@@ -85,7 +85,7 @@
 
 # 💼 Experience
 
-🏢 **Analyst** — CSC
+🏢 **ASSociate** — CSC
 
 💻 **Full Stack Developer Intern** — Namecheap
 
